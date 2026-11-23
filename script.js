@@ -1,112 +1,117 @@
 const leaguePlayers = [
   {
-    name: `Josh`,
-    image: "./images/josh.JPG",
-    score: 1.2,
-    description: "Has been quiet lately trying to duck the Hwang fade"
-  },
-  {
     name: `Hwang`,
     image: "./images/hwang.JPG",
-    score: 1.6,
-    description: "Last seen grinding ranked to reclaim his throne"
+    score: 1.5,
+    prevScore: 1.6,
+    description: "Cherished his freedom from dylan for one game"
   },
   {
-    name: `enjae`,
-    image: "./images/noahgood.JPG",
-    score: 2.4,
-    prevScore: 3.8,
+    name: `long gochu`,
+    image: "./images/robertgood.jpg",
+    score: 1.7,
+    prevScore: 2.6,
     motm: true,
-    description: "Finally broke his glass ceiling"
+    description: "Arguably best mid laner?"
   },
   {
-    name: `Robert`,
-    image: "./images/robert.JPG",
-    score: 2.6,
-    description: "Leblanc jumpscares left and right"
+    name: `Josh`,
+    image: "./images/josh.JPG",
+    score: 1.9,
+    prevScore: 1.2,
+    description: "Bad game or bad player draft?"
+  },
+  {
+    name: `INTING HOMO`,
+    image: "./images/jyp.jpg",
+    score: 2.7,
+    prevScore: 3.8,
+    winstreak: 3,
+    inForm: true,
+    description: "Practice tool paying off"
+  },
+  {
+    name: `Noah`,
+    image: "./images/Noah.png",
+    score: 3.1,
+    prevScore: 2.4,
+    description: "Realizes he's been stat padding off Dylan this entire time"
   },
   {
     name: `Jared`,
     image: "./images/jared3.jpg",
     score: 3.3,
-    description: "What does the new analyst think about new rankings?"
-  },
-  {
-    name: `JL`,
-    image: "./images/jl.JPG",
-    score: 3.8,
-    prevScore: 4.1,
-    description: "How's the winstreak buddy?"
+    description: "Avoiding customs to preserve his ranking"
   },
   {
     name: `Gino`,
     image: "./images/gino.jpg",
-    score: 4.0,
-    prevScore: 4.3,
-    description: "Performed well in an off role"
-  },
-  {
-    name: `Junsoo`,
-    image: "./images/junsoo.jpeg",
-    score: 4.3,
-    prevScore: 5.1,
-    description: "Great performance all around"
-  },
-  {
-    name: `Matt`,
-    image: "./images/matt.JPG",
-    score: 4.4,
-    prevScore: 4.5,
-    winstreak: 3,
-    description: "Unnoteworthy performance, but snagged a couple wins"
+    score: 3.7,
+    prevScore: 4.0,
+    description: "The mountain of top lane"
   },
   {
     name: `Dank`,
     image: "./images/dank.jpeg",
-    score: 5.4,
+    score: 5.1,
+    prevScore: 5.4,
+    winstreak: 4,
+    description: "Might have the longest winstreak in Radiants history"
+  },
+  {
+    name: `Matt`,
+    image: "./images/matt.JPG",
+    score: 5.2,
     prevScore: 4.4,
-    description: "Anvil was a little rusty"
+    description: "Placed out of a role"
+  },
+  {
+    name: `Junsoo`,
+    image: "./images/junsoo.jpeg",
+    score: 5.3,
+    prevScore: 4.3,
+    description: "Some highs and lows"
+  },
+  {
+    name: `Caesar`,
+    image: "./images/shatzgood.PNG",
+    score: 5.7,
+    prevScore: 7.1,
+    inForm: true,
+    description: "Continues to dominate in the support role"
   },
   {
     name: `JBL`,
     image: "./images/boomer.jpeg",
     score: 6.4,
-    prevScore: 6.5,
-    description: "Finally went a regular character and build"
-  },
-  {
-    name: `Caesar`,
-    image: "./images/shatzgood.PNG",
-    score: 7.1,
-    prevScore: 8.3,
-    inForm: true,
-    description: "High performance and a high winrate"
+    prevScore: 6.4,
+    description: "A nonfactor"
   },
   {
     name: `Eugene`,
     image: "./images/eugene.JPG",
     score: 7.3,
-    description: "Had 0 kills both games"
+    description: "If you're reading this: get back to studying"
   },
   {
     name: `Ronen`,
     image: "./images/ron.JPG",
     score: 7.5,
-    prevScore: 3.7,
-    description: "Man was stat padding"
+    description: "Was left to sit on the bench"
   },
   {
     name: `Ethan`,
     image: "./images/ethanbad.JPEG",
-    score: 8.3,
-    prevScore: 8.2,
-    description: "Performance suffered due to team diff"
+    score: 8.1,
+    prevScore: 8.3,
+    description: "Amumu keeping his stock afloat"
   },
   {
     name: `Dylan`,
     image: "./images/dylan-league.png",
-    score: 9.6,
-    description: "Was last seen practicing against AI bots"
+    score: 9.8,
+    prevScore: 9.6,
+    description: "Im sorry little one"
   },
 ];
 
