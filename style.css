@@ -96,6 +96,11 @@ body {
   transition: all 0.2s ease;
 }
 
+.tab:not(.active):not(.discontinued):hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
 .tab.active {
   background: linear-gradient(135deg, var(--accent), var(--cyan));
   color: #060714;

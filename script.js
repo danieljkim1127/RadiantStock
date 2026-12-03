@@ -117,6 +117,82 @@ const leaguePlayers = [
   },
 ];
 
+// Keep this list ordered by score (lowest = best) - the page also sorts it
+// automatically, so a player out of place here still displays correctly.
+const basketballPlayers = [
+  {
+    name: `JW`,
+    image: "./images/JW.png",
+    score: 1.5,
+    description: "Good shooter but hasn't played in awhile I imagine"
+  },
+  {
+    name: `Michael`,
+    image: "./images/Mike.png",
+    score: 1.9,
+    description: "Would be higher if it wasn't for his knee injury"
+  },
+  {
+    name: `Jacob`,
+    image: "./images/Jacob.png",
+    score: 2.3,
+    description: "Tall and solid"
+  },
+  {
+    name: `Hwang`,
+    image: "./images/hwang.JPG",
+    score: 3.1,
+    description: "He can drive but he can't shoot"
+  },
+  {
+    name: `Shatz`,
+    image: "./images/shatzgood.PNG",
+    score: 4.1,
+    description: "Good rebound and drives but also can't shoot"
+  },
+  {
+    name: `Matt`,
+    image: "./images/matt.JPG",
+    score: 4.9,
+    description: "Skilled but low effort"
+  },
+  {
+    name: `JBL`,
+    image: "./images/boomer.jpeg",
+    score: 5.6,
+    description: "Super skilled but 0 effort and no meat on his bones"
+  },
+  {
+    name: `Dank`,
+    image: "./images/dank.jpeg",
+    score: 7.7,
+    description: "3 and D"
+  },
+  {
+    name: `Eugene`,
+    image: "./images/eugene.JPG",
+    score: 7.9,
+    description: "Big body"
+  },
+  {
+    name: `Ethan`,
+    image: "./images/ethanbad.JPEG",
+    score: 8.0,
+    description: "Good for boards"
+  },
+  {
+    name: `JL`,
+    image: "./images/jl.JPG",
+    score: 8.6,
+    description: "Yuki Kawamura without the skill"
+  },
+];
+
+const rankings = {
+  league: leaguePlayers,
+  basketball: basketballPlayers,
+};
+
 // Maps a player's raw score (lower = better) onto a 40-100 "OVR" rating
 // (higher = better) on a fixed scale: score 1 -> 100, score 10 -> 40.
 // Fixed (not relative to the current roster) so a player's OVR doesn't
@@ -133,11 +209,12 @@ function getTier(ovr) {
   return "bronze";
 }
 
-function renderLeaderboard() {
+function renderLeaderboard(players) {
   const container = document.getElementById("players-container");
   container.innerHTML = "";
 
-  leaguePlayers.forEach(player => {
+  // Always display best (lowest score) first, regardless of list order.
+  [...players].sort((a, b) => a.score - b.score).forEach(player => {
     const ovr = convertToOvr(player.score);
     const tier = getTier(ovr);
 
@@ -221,4 +298,29 @@ function showValorantDiscontinued() {
   showToast("Valorant rankings have been discontinued.");
 }
 
-window.addEventListener("DOMContentLoaded", renderLeaderboard);
+// Switches the visible ranking. The choice is kept in the URL hash
+// (e.g. #basketball) so a link can open straight to a specific sport.
+function showRanking(sport) {
+  if (!rankings[sport]) sport = "league";
+
+  document.querySelectorAll(".tab[data-sport]").forEach(tab => {
+    const isActive = tab.dataset.sport === sport;
+    tab.classList.toggle("active", isActive);
+    tab.setAttribute("aria-pressed", isActive);
+  });
+
+  renderLeaderboard(rankings[sport]);
+
+  if (location.hash.slice(1) !== sport) {
+    history.replaceState(null, "", `#${sport}`);
+  }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".tab[data-sport]").forEach(tab => {
+    tab.addEventListener("click", () => showRanking(tab.dataset.sport));
+  });
+  showRanking(location.hash.slice(1));
+});
+
+window.addEventListener("hashchange", () => showRanking(location.hash.slice(1)));
