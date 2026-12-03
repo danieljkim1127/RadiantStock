@@ -7,12 +7,13 @@ const leaguePlayers = [
     description: "Cherished his freedom from dylan for one game"
   },
   {
-    name: `long gochu`,
-    image: "./images/robertgood.jpg",
-    score: 1.7,
-    prevScore: 2.6,
+    name: `INTING HOMO`,
+    image: "./images/jyp.jpg",
+    score: 1.8,
+    prevScore: 2.7,
+    winstreak: 6,
     motm: true,
-    description: "Arguably best mid laner?"
+    description: "Why did no one ban lee sin"
   },
   {
     name: `Josh`,
@@ -22,13 +23,11 @@ const leaguePlayers = [
     description: "Bad game or bad player draft?"
   },
   {
-    name: `INTING HOMO`,
-    image: "./images/jyp.jpg",
-    score: 2.7,
-    prevScore: 3.8,
-    winstreak: 3,
-    inForm: true,
-    description: "Practice tool paying off"
+    name: `Robert`,
+    image: "./images/robertgood.jpg",
+    score: 2.9,
+    prevScore: 1.7,
+    description: "Gets banned out and can't play other roles or champs"
   },
   {
     name: `Noah`,
@@ -44,11 +43,27 @@ const leaguePlayers = [
     description: "Avoiding customs to preserve his ranking"
   },
   {
-    name: `Gino`,
+    name: `Ubuditcher`,
     image: "./images/gino.jpg",
-    score: 3.7,
-    prevScore: 4.0,
-    description: "The mountain of top lane"
+    score: 3.5,
+    prevScore: 3.7,
+    inForm: true,
+    description: "Played all games off role and did well"
+  },
+  {
+    name: `Matt`,
+    image: "./images/matt.JPG",
+    score: 4.7,
+    prevScore: 5.2,
+    winstreak: 3,
+    description: "Solid performance but not nearly enough to justify being in top 5"
+  },
+  {
+    name: `Junsoo`,
+    image: "./images/junsoo.jpeg",
+    score: 4.9,
+    prevScore: 5.3,
+    description: "Did very well but threw a little bit the last game"
   },
   {
     name: `Dank`,
@@ -56,21 +71,7 @@ const leaguePlayers = [
     score: 5.1,
     prevScore: 5.4,
     winstreak: 4,
-    description: "Might have the longest winstreak in Radiants history"
-  },
-  {
-    name: `Matt`,
-    image: "./images/matt.JPG",
-    score: 5.2,
-    prevScore: 4.4,
-    description: "Placed out of a role"
-  },
-  {
-    name: `Junsoo`,
-    image: "./images/junsoo.jpeg",
-    score: 5.3,
-    prevScore: 4.3,
-    description: "Some highs and lows"
+    description: "Winstreak broken by JL"
   },
   {
     name: `Caesar`,
@@ -85,7 +86,7 @@ const leaguePlayers = [
     image: "./images/boomer.jpeg",
     score: 6.4,
     prevScore: 6.4,
-    description: "A nonfactor"
+    description: "Went support, unnoteworthy performance"
   },
   {
     name: `Eugene`,
@@ -96,8 +97,9 @@ const leaguePlayers = [
   {
     name: `Ronen`,
     image: "./images/ron.JPG",
-    score: 7.5,
-    description: "Was left to sit on the bench"
+    score: 7.8,
+    prevScore: 7.5,
+    description: "Did not have a fun time"
   },
   {
     name: `Ethan`,
